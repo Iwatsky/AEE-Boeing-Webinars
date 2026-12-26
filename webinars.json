@@ -1,16 +1,34 @@
 {
-  "updated_at": "2026-11-18T20:11:51.640916+00:00",
+  "updated_at": "2026-12-26T17:29:56.741515+00:00",
   "source": "https://www.aeecenter.org/membership/member-webinars/",
-  "count": 1,
+  "count": 3,
   "webinars": [
     {
-      "title": "Analyzing the Environmental Impact of AI",
-      "date_raw": "Nov 19, 2026",
+      "title": "Grading BEPS Policy Implementation: Recommendations and Practical Challenges",
+      "date_raw": "Jan 26, 2027",
+      "time_raw": "12:00 pm-1:00 pm",
+      "ceu_credits": "0.2",
+      "nonmember_price": "25",
+      "members_only": false,
+      "register_url": "https://education.aeecenter.org/products/grading-beps-policy-implementation-recommendations-and-practical-challenges#tab-product_tab_overview"
+    },
+    {
+      "title": "Ground-Up Thinking: Integrating Geothermal Systems Into Modern Building Design & Retrofits",
+      "date_raw": "Feb 03, 2027",
+      "time_raw": "12:00 pm-1:00 pm",
+      "ceu_credits": "0.2",
+      "nonmember_price": "25",
+      "members_only": false,
+      "register_url": "https://education.aeecenter.org/products/ground-up-thinking-integrating-geothermal-systems-into-modern-building-design-retrofits#tab-product_tab_overview"
+    },
+    {
+      "title": "CEM Hot Topics 2027: Time-Sensitive Tools and Opportunities for Energy Managers",
+      "date_raw": "Feb 18, 2027",
       "time_raw": "11:00 am-12:00 pm",
       "ceu_credits": "0.2",
       "nonmember_price": "25",
       "members_only": false,
-      "register_url": "https://education.aeecenter.org/products/environmental-impact-of-ai#tab-product_tab_overview"
+      "register_url": "https://education.aeecenter.org/products/cem-hot-topics-2027-time-sensitive-tools-and-opportunities-for-energy-managers#tab-product_tab_overview"
     }
   ]
 }
